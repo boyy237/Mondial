@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/dark_purple"
+            app:titleTextColor="@color/gold"/>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text=" Profil" android:textColor="@color/gold"
+                android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ton nom" android:textColor="@color/silver" android:textSize="12sp"/>
+            <EditText android:id="@+id/etNom"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Entre ton nom..." android:textColor="@color/text_light"
+                android:textColorHint="@color/muted" android:backgroundTint="@color/gold"
+                android:inputType="textPersonName" android:layout_marginBottom="16dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Thématique préférée" android:textColor="@color/silver" android:textSize="12sp"/>
+            <Spinner android:id="@+id/spinnerThematique"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:backgroundTint="@color/gold" android:layout_marginBottom="24dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text=" Apparence" android:textColor="@color/gold"
+                android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+
+            <Switch android:id="@+id/switchModeSombre"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Mode sombre" android:textColor="@color/text_light"
+                android:thumbTint="@color/gold" android:trackTint="@color/dark_purple"
+                android:layout_marginBottom="32dp"/>
+
+            <Button android:id="@+id/btnSauvegarder"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text=" Sauvegarder" android:backgroundTint="@color/gold"
+                android:textColor="@color/bg_dark" android:textStyle="bold" android:padding="14dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Fond circulaire violet -->
+    <path android:fillColor="#1E1040"
+        android:pathData="M60,5 A55,55 0 1,1 59.9,5 Z"/>
+    <!-- Étoile dorée -->
+    <path android:fillColor="#FFD700"
+        android:pathData="M60,22 L66,42 L88,42 L71,55 L77,75 L60,62 L43,75 L49,55 L32,42 L54,42 Z"/>
+    <!-- Petites étoiles décoratives -->
+    <path android:fillColor="#C0C0C0"
+        android:pathData="M25,25 L27,31 L33,31 L28,35 L30,41 L25,37 L20,41 L22,35 L17,31 L23,31 Z"/>
+    <path android:fillColor="#C0C0C0"
+        android:pathData="M90,80 L92,86 L98,86 L93,90 L95,96 L90,92 L85,96 L87,90 L82,86 L88,86 Z"/>
+</vector>

@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.MondiaL.fantasy_app-mergeDebugResources-31:/values-en/values-en.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\LENOVO\\StudioProjects\\Mondial.1\\app\\src\\main\\res\\values-en\\strings.xml",
+                    "from": {
+                        "startLines": "7,2,9,8,3,5,6,4",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "341,57,479,410,103,231,286,171",
+                        "endColumns": "67,44,89,67,66,53,53,58",
+                        "endOffsets": "404,97,564,473,165,280,335,225"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,123,168,258,326,393,447,501",
+                        "endColumns": "67,44,89,67,66,53,53,58",
+                        "endOffsets": "118,163,253,321,388,442,496,555"
+                    }
+                }
+            ]
+        }
+    ]
+}

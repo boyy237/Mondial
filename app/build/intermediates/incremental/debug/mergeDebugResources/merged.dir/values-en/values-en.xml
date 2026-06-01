@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ajouter_collection">Add to my collection</string>
+    <string name="app_name">MondiaL</string>
+    <string name="collection_vide">Your collection is empty. Search for movies !</string>
+    <string name="pas_de_connexion">No Internet connection</string>
+    <string name="titre_collection">My Fantasy Collection</string>
+    <string name="titre_detail">Movie Détail</string>
+    <string name="titre_parametres">Settings</string>
+    <string name="titre_recherche">Fantasy Search</string>
+</resources>

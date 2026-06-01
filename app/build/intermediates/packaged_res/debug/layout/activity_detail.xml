@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/dark_purple"
+            app:titleTextColor="@color/gold" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Affiche -->
+            <ImageView
+                android:id="@+id/imgAffiche"
+                android:layout_width="match_parent"
+                android:layout_height="280dp"
+                android:scaleType="centerCrop"
+                android:contentDescription="Affiche" />
+
+            <!-- Infos TMDB dans TableLayout -->
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:stretchColumns="1">
+
+                <TableRow>
+                    <TextView android:text="Titre" android:textColor="@color/silver"
+                        android:padding="4dp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvTitre" android:textColor="@color/gold"
+                        android:padding="4dp" android:textStyle="bold" android:textSize="16sp"/>
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Sortie" android:textColor="@color/silver" android:padding="4dp"/>
+                    <TextView android:id="@+id/tvDateSortie" android:textColor="@color/text_light" android:padding="4dp"/>
+                </TableRow>
+
+                <TableRow>
+                    <TextView android:text="Note" android:textColor="@color/silver" android:padding="4dp"/>
+                    <TextView android:id="@+id/tvNoteTmdb" android:textColor="@color/gold" android:padding="4dp"/>
+                </TableRow>
+
+            </TableLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Synopsis" android:textColor="@color/gold"
+                android:textStyle="bold" android:textSize="14sp" android:layout_marginTop="12dp"/>
+
+            <TextView android:id="@+id/tvSynopsis"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/text_light" android:lineSpacingExtra="4dp"
+                android:layout_marginTop="4dp"/>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/dark_purple" android:layout_marginVertical="16dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="✦ Ma section personnelle" android:textColor="@color/gold"
+                android:textStyle="bold" android:textSize="15sp" android:layout_marginBottom="12dp"/>
+
+            <!-- Spinner statut -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Statut" android:textColor="@color/silver" android:textSize="12sp"/>
+            <Spinner android:id="@+id/spinnerStatut"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:backgroundTint="@color/gold" android:layout_marginBottom="12dp"/>
+
+            <!-- RatingBar -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Ma note (sur 5)" android:textColor="@color/silver" android:textSize="12sp"/>
+            <RatingBar android:id="@+id/ratingBar"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:numStars="5" android:stepSize="0.5"
+                android:progressTint="@color/gold" android:layout_marginBottom="12dp"/>
+
+            <!-- EditText avis -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Mon avis" android:textColor="@color/silver" android:textSize="12sp"/>
+            <EditText android:id="@+id/etAvis"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Écris ton avis..." android:textColorHint="@color/muted"
+                android:textColor="@color/text_light" android:backgroundTint="@color/gold"
+                android:minLines="3" android:gravity="top" android:inputType="textMultiLine"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- DatePicker -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Date de visionnage" android:textColor="@color/silver" android:textSize="12sp"/>
+            <TextView android:id="@+id/tvDateVisionnage"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="📅 Appuyer pour choisir une date"
+                android:textColor="@color/gold" android:padding="10dp"
+                android:background="@color/dark_purple" android:layout_marginBottom="12dp"/>
+
+            <!-- CheckBox -->
+            <CheckBox android:id="@+id/checkFavori"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="⭐ Film favori" android:textColor="@color/text_light"
+                android:buttonTint="@color/gold" android:layout_marginBottom="8dp"/>
+
+            <!-- Switch -->
+            <Switch android:id="@+id/switchNotifier"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🔔 Me notifier" android:textColor="@color/text_light"
+                android:thumbTint="@color/gold" android:trackTint="@color/dark_purple"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- RadioGroup -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Format visionné" android:textColor="@color/silver" android:textSize="12sp"/>
+            <RadioGroup android:id="@+id/radioGroupFormat"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="16dp">
+                <RadioButton android:id="@+id/radioCinema"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Cinéma" android:textColor="@color/text_light"
+                    android:buttonTint="@color/gold" android:layout_marginEnd="12dp"/>
+                <RadioButton android:id="@+id/radioStreaming"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Streaming" android:textColor="@color/text_light"
+                    android:buttonTint="@color/gold" android:layout_marginEnd="12dp"
+                    android:checked="true"/>
+                <RadioButton android:id="@+id/radioDvd"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="DVD" android:textColor="@color/text_light"
+                    android:buttonTint="@color/gold"/>
+            </RadioGroup>
+
+            <!-- Bouton -->
+            <Button android:id="@+id/btnAjouter"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="✦ Ajouter à ma collection"
+                android:backgroundTint="@color/gold" android:textColor="@color/bg_dark"
+                android:textStyle="bold" android:padding="14dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
